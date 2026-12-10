@@ -25,7 +25,7 @@ jobs:
           distribution: temurin
           java-version: 25
       - name: Start Redis
-        uses: shogo82148/actions-setup-redis@150906fab87a5a47389690ecfe185c93119ae5dc # v1.63.0
+        uses: shogo82148/actions-setup-redis@6271850858c90683f669ba2e66eb4bd2100c5d99 # v1.66.0
         with:
           redis-version: latest
       - name: Deploy to Sonatype
